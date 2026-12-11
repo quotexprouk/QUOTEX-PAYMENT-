@@ -1,0 +1,6 @@
+{
+  "name": "PayGate Receive",
+  "description": "Multi-channel payment receiving portal supporting Popular, E-Pay (bKash, Nagad), and Crypto networks (Binance Pay, Bybit Pay, KuCoin Pay, USDT, USDC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
